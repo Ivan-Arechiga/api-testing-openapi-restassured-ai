@@ -1,0 +1,4 @@
+/workspaces/api-testing-openapi-restassured-ai/rest-assured/src/test/java/com/qa/ra/tests/UserApiTests.java
+/workspaces/api-testing-openapi-restassured-ai/rest-assured/src/test/java/com/qa/ra/tests/BaseApiTest.java
+/workspaces/api-testing-openapi-restassured-ai/rest-assured/src/test/java/com/qa/ra/tests/AuthenticationApiTests.java
+/workspaces/api-testing-openapi-restassured-ai/rest-assured/src/test/java/com/qa/ra/tests/ResourceApiTests.java

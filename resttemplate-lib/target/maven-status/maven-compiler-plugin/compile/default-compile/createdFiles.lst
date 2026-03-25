@@ -1,0 +1,4 @@
+com/qa/rt/client/BaseRestClient.class
+com/qa/rt/utils/ResponseUtils.class
+com/qa/rt/client/UserServiceClient.class
+com/qa/rt/client/AuthServiceClient.class

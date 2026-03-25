@@ -1,0 +1,6 @@
+/workspaces/api-testing-openapi-restassured-ai/rest-assured/src/main/java/com/qa/ra/client/AuthApiClient.java
+/workspaces/api-testing-openapi-restassured-ai/rest-assured/src/main/java/com/qa/ra/utils/ResponseValidator.java
+/workspaces/api-testing-openapi-restassured-ai/rest-assured/src/main/java/com/qa/ra/client/UserApiClient.java
+/workspaces/api-testing-openapi-restassured-ai/rest-assured/src/main/java/com/qa/ra/utils/RequestHelper.java
+/workspaces/api-testing-openapi-restassured-ai/rest-assured/src/main/java/com/qa/ra/client/ApiClient.java
+/workspaces/api-testing-openapi-restassured-ai/rest-assured/src/main/java/com/qa/ra/utils/ApiConstants.java

@@ -1,0 +1,46 @@
+-------------------------------------------------------------------------------
+Test set: com.qa.ra.tests.UserApiTests
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 6, Errors: 3, Skipped: 0, Time elapsed: 3.745 s <<< FAILURE! - in com.qa.ra.tests.UserApiTests
+testListUsersSecondPage  Time elapsed: 2.747 s  <<< FAILURE!
+java.lang.AssertionError: Status code mismatch. Expected: 200, Actual: 403
+	at com.qa.ra.tests.UserApiTests.testListUsersSecondPage(UserApiTests.java:51)
+
+testUpdateUserFull  Time elapsed: 0.21 s  <<< ERROR!
+io.restassured.path.json.exception.JsonPathException: Failed to parse the JSON document
+	at com.qa.ra.tests.UserApiTests.testUpdateUserFull(UserApiTests.java:115)
+Caused by: groovy.json.JsonException: Lexing failed on line: 1, column: 1, while reading '<', no possible valid JSON value or punctuation could be recognized.
+	at com.qa.ra.tests.UserApiTests.testUpdateUserFull(UserApiTests.java:115)
+
+testGetNonExistentUser  Time elapsed: 0.098 s  <<< FAILURE!
+java.lang.AssertionError: Status code mismatch. Expected: 404, Actual: 403
+	at com.qa.ra.tests.UserApiTests.testGetNonExistentUser(UserApiTests.java:192)
+
+testUpdateUserPartial  Time elapsed: 0.09 s  <<< ERROR!
+io.restassured.path.json.exception.JsonPathException: Failed to parse the JSON document
+	at com.qa.ra.tests.UserApiTests.testUpdateUserPartial(UserApiTests.java:141)
+Caused by: groovy.json.JsonException: Lexing failed on line: 1, column: 1, while reading '<', no possible valid JSON value or punctuation could be recognized.
+	at com.qa.ra.tests.UserApiTests.testUpdateUserPartial(UserApiTests.java:141)
+
+testCreateUserWithoutName  Time elapsed: 0.234 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: Unexpected status code: 403 ==> expected: <true> but was: <false>
+	at com.qa.ra.tests.UserApiTests.testCreateUserWithoutName(UserApiTests.java:212)
+
+testDeleteUser  Time elapsed: 0.098 s  <<< ERROR!
+io.restassured.path.json.exception.JsonPathException: Failed to parse the JSON document
+	at com.qa.ra.tests.UserApiTests.testDeleteUser(UserApiTests.java:165)
+Caused by: groovy.json.JsonException: Lexing failed on line: 1, column: 1, while reading '<', no possible valid JSON value or punctuation could be recognized.
+	at com.qa.ra.tests.UserApiTests.testDeleteUser(UserApiTests.java:165)
+
+testGetUserById  Time elapsed: 0.094 s  <<< FAILURE!
+java.lang.AssertionError: Status code mismatch. Expected: 200, Actual: 403
+	at com.qa.ra.tests.UserApiTests.testGetUserById(UserApiTests.java:99)
+
+testCreateUserSuccessfully  Time elapsed: 0.076 s  <<< FAILURE!
+java.lang.AssertionError: Status code mismatch. Expected: 201, Actual: 403
+	at com.qa.ra.tests.UserApiTests.testCreateUserSuccessfully(UserApiTests.java:74)
+
+testListUsersFirstPage  Time elapsed: 0.088 s  <<< FAILURE!
+java.lang.AssertionError: Status code mismatch. Expected: 200, Actual: 403
+	at com.qa.ra.tests.UserApiTests.testListUsersFirstPage(UserApiTests.java:30)
+

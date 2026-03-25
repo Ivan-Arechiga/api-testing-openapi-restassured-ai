@@ -1,0 +1,4 @@
+com/qa/ra/tests/UserApiTests.class
+com/qa/ra/tests/AuthenticationApiTests.class
+com/qa/ra/tests/BaseApiTest.class
+com/qa/ra/tests/ResourceApiTests.class

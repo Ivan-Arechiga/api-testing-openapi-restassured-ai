@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: com.qa.ra.tests.AuthenticationApiTests
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 0.251 s <<< FAILURE! - in com.qa.ra.tests.AuthenticationApiTests
+testLoginInvalidEmail  Time elapsed: 0.09 s  <<< FAILURE!
+java.lang.AssertionError: Status code mismatch. Expected: 400, Actual: 403
+	at com.qa.ra.tests.AuthenticationApiTests.testLoginInvalidEmail(AuthenticationApiTests.java:69)
+
+testLoginWrongPassword  Time elapsed: 0.084 s  <<< FAILURE!
+java.lang.AssertionError: Status code mismatch. Expected: 400, Actual: 403
+	at com.qa.ra.tests.AuthenticationApiTests.testLoginWrongPassword(AuthenticationApiTests.java:49)
+
+testLoginSuccessfully  Time elapsed: 0.076 s  <<< FAILURE!
+java.lang.AssertionError: Status code mismatch. Expected: 200, Actual: 403
+	at com.qa.ra.tests.AuthenticationApiTests.testLoginSuccessfully(AuthenticationApiTests.java:28)
+

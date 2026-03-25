@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: com.qa.ra.tests.ResourceApiTests
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.104 s <<< FAILURE! - in com.qa.ra.tests.ResourceApiTests
+testListResources  Time elapsed: 0.047 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.qa.ra.client.ApiClient.get(String)" because "this.apiClient" is null
+	at com.qa.ra.tests.ResourceApiTests.testListResources(ResourceApiTests.java:33)
+
+testGetResourceById  Time elapsed: 0.003 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.qa.ra.client.ApiClient.get(String)" because "this.apiClient" is null
+	at com.qa.ra.tests.ResourceApiTests.testGetResourceById(ResourceApiTests.java:63)
+

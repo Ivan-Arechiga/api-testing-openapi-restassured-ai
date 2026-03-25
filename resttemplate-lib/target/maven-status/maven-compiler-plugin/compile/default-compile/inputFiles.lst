@@ -1,0 +1,4 @@
+/workspaces/api-testing-openapi-restassured-ai/resttemplate-lib/src/main/java/com/qa/rt/utils/ResponseUtils.java
+/workspaces/api-testing-openapi-restassured-ai/resttemplate-lib/src/main/java/com/qa/rt/client/BaseRestClient.java
+/workspaces/api-testing-openapi-restassured-ai/resttemplate-lib/src/main/java/com/qa/rt/client/UserServiceClient.java
+/workspaces/api-testing-openapi-restassured-ai/resttemplate-lib/src/main/java/com/qa/rt/client/AuthServiceClient.java

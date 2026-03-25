@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="com.qa.ra.tests.UserApiTests" time="3.745" tests="9" errors="3" skipped="0" failures="6">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/workspaces/api-testing-openapi-restassured-ai/rest-assured/target/test-classes:/workspaces/api-testing-openapi-restassured-ai/rest-assured/target/classes:/home/codespace/.m2/repository/io/rest-assured/rest-assured/5.3.1/rest-assured-5.3.1.jar:/home/codespace/.m2/repository/org/apache/groovy/groovy/4.0.11/groovy-4.0.11.jar:/home/codespace/.m2/repository/org/apache/groovy/groovy-xml/4.0.11/groovy-xml-4.0.11.jar:/home/codespace/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/home/codespace/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/home/codespace/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/codespace/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/home/codespace/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/home/codespace/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/home/codespace/.m2/repository/io/rest-assured/json-path/5.3.1/json-path-5.3.1.jar:/home/codespace/.m2/repository/org/apache/groovy/groovy-json/4.0.11/groovy-json-4.0.11.jar:/home/codespace/.m2/repository/io/rest-assured/rest-assured-common/5.3.1/rest-assured-common-5.3.1.jar:/home/codespace/.m2/repository/io/rest-assured/xml-path/5.3.1/xml-path-5.3.1.jar:/home/codespace/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/home/codespace/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.2/junit-jupiter-api-5.9.2.jar:/home/codespace/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/home/codespace/.m2/repository/org/junit/platform/junit-platform-commons/1.9.2/junit-platform-commons-1.9.2.jar:/home/codespace/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/codespace/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.2/junit-jupiter-engine-5.9.2.jar:/home/codespace/.m2/repository/org/junit/platform/junit-platform-engine/1.9.2/junit-platform-engine-1.9.2.jar:/home/codespace/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.2/junit-jupiter-params-5.9.2.jar:/home/codespace/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/home/codespace/.m2/repository/org/slf4j/slf4j-api/2.0.5/slf4j-api-2.0.5.jar:/home/codespace/.m2/repository/org/slf4j/slf4j-simple/2.0.5/slf4j-simple-2.0.5.jar:/home/codespace/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="session.topDirectory" value="/workspaces/api-testing-openapi-restassured-ai/rest-assured"/>
+    <property name="sun.boot.library.path" value="/usr/local/sdkman/candidates/java/25.0.1-ms/lib"/>
+    <property name="sun.java.command" value="/workspaces/api-testing-openapi-restassured-ai/rest-assured/target/surefire/surefirebooter9938474426864740744.jar /workspaces/api-testing-openapi-restassured-ai/rest-assured/target/surefire 2026-03-25T23-45-01_877-jvmRun1 surefire11945991412002379820tmp surefire_06430321152995229816tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/workspaces/api-testing-openapi-restassured-ai/rest-assured/target/test-classes:/workspaces/api-testing-openapi-restassured-ai/rest-assured/target/classes:/home/codespace/.m2/repository/io/rest-assured/rest-assured/5.3.1/rest-assured-5.3.1.jar:/home/codespace/.m2/repository/org/apache/groovy/groovy/4.0.11/groovy-4.0.11.jar:/home/codespace/.m2/repository/org/apache/groovy/groovy-xml/4.0.11/groovy-xml-4.0.11.jar:/home/codespace/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/home/codespace/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/home/codespace/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/codespace/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/home/codespace/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/home/codespace/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/home/codespace/.m2/repository/io/rest-assured/json-path/5.3.1/json-path-5.3.1.jar:/home/codespace/.m2/repository/org/apache/groovy/groovy-json/4.0.11/groovy-json-4.0.11.jar:/home/codespace/.m2/repository/io/rest-assured/rest-assured-common/5.3.1/rest-assured-common-5.3.1.jar:/home/codespace/.m2/repository/io/rest-assured/xml-path/5.3.1/xml-path-5.3.1.jar:/home/codespace/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/home/codespace/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.2/junit-jupiter-api-5.9.2.jar:/home/codespace/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/home/codespace/.m2/repository/org/junit/platform/junit-platform-commons/1.9.2/junit-platform-commons-1.9.2.jar:/home/codespace/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/codespace/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.2/junit-jupiter-engine-5.9.2.jar:/home/codespace/.m2/repository/org/junit/platform/junit-platform-engine/1.9.2/junit-platform-engine-1.9.2.jar:/home/codespace/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.2/junit-jupiter-params-5.9.2.jar:/home/codespace/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/home/codespace/.m2/repository/org/slf4j/slf4j-api/2.0.5/slf4j-api-2.0.5.jar:/home/codespace/.m2/repository/org/slf4j/slf4j-simple/2.0.5/slf4j-simple-2.0.5.jar:/home/codespace/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/codespace"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="/usr/local/sdkman/candidates/java/25.0.1-ms"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/workspaces/api-testing-openapi-restassured-ai/rest-assured"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="surefire.real.class.path" value="/workspaces/api-testing-openapi-restassured-ai/rest-assured/target/surefire/surefirebooter9938474426864740744.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.1+8-LTS"/>
+    <property name="user.name" value="codespace"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.8.0-1044-azure"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Microsoft-12574222"/>
+    <property name="localRepository" value="/home/codespace/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="25.0.1"/>
+    <property name="user.dir" value="/workspaces/api-testing-openapi-restassured-ai/rest-assured"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="25.0.1+8-LTS"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="testListUsersSecondPage" classname="com.qa.ra.tests.UserApiTests" time="2.747">
+    <failure message="Status code mismatch. Expected: 200, Actual: 403" type="java.lang.AssertionError">java.lang.AssertionError: Status code mismatch. Expected: 200, Actual: 403
+	at com.qa.ra.tests.UserApiTests.testListUsersSecondPage(UserApiTests.java:51)
+</failure>
+    <system-err><![CDATA[[main] INFO com.qa.ra.tests.BaseApiTest - === Setting up test ===
+[main] INFO com.qa.ra.tests.BaseApiTest - Starting: List users second page
+[main] INFO com.qa.ra.client.UserApiClient - Listing users - page: 1
+[main] INFO com.qa.ra.client.ApiClient - GET request to: /users with param: page=1
+[main] INFO com.qa.ra.client.UserApiClient - Listing users - page: 2
+[main] INFO com.qa.ra.client.ApiClient - GET request to: /users with param: page=2
+[main] INFO com.qa.ra.utils.ResponseValidator - Validating status code. Expected: 200, Actual: 403
+]]></system-err>
+  </testcase>
+  <testcase name="testUpdateUserFull" classname="com.qa.ra.tests.UserApiTests" time="0.21">
+    <error message="Failed to parse the JSON document" type="io.restassured.path.json.exception.JsonPathException"><![CDATA[io.restassured.path.json.exception.JsonPathException: Failed to parse the JSON document
+	at com.qa.ra.tests.UserApiTests.testUpdateUserFull(UserApiTests.java:115)
+Caused by: groovy.json.JsonException: Lexing failed on line: 1, column: 1, while reading '<', no possible valid JSON value or punctuation could be recognized.
+	at com.qa.ra.tests.UserApiTests.testUpdateUserFull(UserApiTests.java:115)
+]]></error>
+    <system-err><![CDATA[[main] INFO com.qa.ra.tests.BaseApiTest - === Setting up test ===
+[main] INFO com.qa.ra.tests.BaseApiTest - Starting: Update user full (PUT)
+[main] INFO com.qa.ra.client.UserApiClient - Creating user - name: QA Test User, job: Senior QA Engineer
+[main] INFO com.qa.ra.client.ApiClient - POST request to: /users
+]]></system-err>
+  </testcase>
+  <testcase name="testGetNonExistentUser" classname="com.qa.ra.tests.UserApiTests" time="0.098">
+    <failure message="Status code mismatch. Expected: 404, Actual: 403" type="java.lang.AssertionError">java.lang.AssertionError: Status code mismatch. Expected: 404, Actual: 403
+	at com.qa.ra.tests.UserApiTests.testGetNonExistentUser(UserApiTests.java:192)
+</failure>
+    <system-err><![CDATA[[main] INFO com.qa.ra.tests.BaseApiTest - === Setting up test ===
+[main] INFO com.qa.ra.tests.BaseApiTest - Starting: Get non-existent user
+[main] INFO com.qa.ra.client.UserApiClient - Getting user - ID: 9999
+[main] INFO com.qa.ra.client.ApiClient - GET request to: /users/9999
+[main] INFO com.qa.ra.utils.ResponseValidator - Validating status code. Expected: 404, Actual: 403
+]]></system-err>
+  </testcase>
+  <testcase name="testUpdateUserPartial" classname="com.qa.ra.tests.UserApiTests" time="0.09">
+    <error message="Failed to parse the JSON document" type="io.restassured.path.json.exception.JsonPathException"><![CDATA[io.restassured.path.json.exception.JsonPathException: Failed to parse the JSON document
+	at com.qa.ra.tests.UserApiTests.testUpdateUserPartial(UserApiTests.java:141)
+Caused by: groovy.json.JsonException: Lexing failed on line: 1, column: 1, while reading '<', no possible valid JSON value or punctuation could be recognized.
+	at com.qa.ra.tests.UserApiTests.testUpdateUserPartial(UserApiTests.java:141)
+]]></error>
+    <system-err><![CDATA[[main] INFO com.qa.ra.tests.BaseApiTest - === Setting up test ===
+[main] INFO com.qa.ra.tests.BaseApiTest - Starting: Update user partial (PATCH)
+[main] INFO com.qa.ra.client.UserApiClient - Creating user - name: QA Test User, job: Senior QA Engineer
+[main] INFO com.qa.ra.client.ApiClient - POST request to: /users
+]]></system-err>
+  </testcase>
+  <testcase name="testCreateUserWithoutName" classname="com.qa.ra.tests.UserApiTests" time="0.234">
+    <failure message="Unexpected status code: 403 ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: Unexpected status code: 403 ==> expected: <true> but was: <false>
+	at com.qa.ra.tests.UserApiTests.testCreateUserWithoutName(UserApiTests.java:212)
+]]></failure>
+    <system-out><![CDATA[<html lang="en-US">
+  <head>
+    <title>Just a moment...</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+    <meta name="robots" content="noindex,nofollow"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style>
+    <meta http-equiv="refresh" content="360"/>
+  </head>
+  <body>
+    <div class="main-wrapper" role="main">
+      <div class="main-content">
+        <noscript>
+          <div class="h2">
+            <span id="challenge-error-text">Enable JavaScript and cookies to continue</span>
+          </div>
+        </noscript>
+      </div>
+    </div>
+    <script>(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9e21c98fff458ac8',cH: 'MYEerah1tIX3ysGwACN.o3j0VvjGgoR5Eu2ShohwmdY-1774482306-1.2.1.1-Zx.1B_ZrPVZKr1JiLrb2bdtqIMDi.Atj_3YXS8dAfUPqOYL4v._UaP07SyK9Deis',cUPMDTk:"/api/users?__cf_chl_tk=J9PDJlw9HvXkN3lyMN2SZqieIVuAyxeUZ0ogNR8SKE8-1774482306-1.0.1.1-_.FELlfimSRK1v.9fhypbJegj2Bqxi1nFwpLAKsf9gw",cFPWv: 'g',cITimeS: '1774482306',cTplC:0,cTplO:0,cTplV:5,cTplB: '0',fa:"/api/users?__cf_chl_f_tk=J9PDJlw9HvXkN3lyMN2SZqieIVuAyxeUZ0ogNR8SKE8-1774482306-1.0.1.1-_.FELlfimSRK1v.9fhypbJegj2Bqxi1nFwpLAKsf9gw",md: '6tPLgId2tf6H_WIEsdl9Y5LRqT0mFNDEvYeeyUIfqNI-1774482306-1.2.1.1-zm5jd_3j1BzB37ZWacJBjTeP3woCKB5VgXe_gq9oHp1eaTOCUPMhHObtg8uo16FYMCE0GH9wW52YBehxyTZPZYocPrhZw2qQxS2AY1KXKwj8IFbTFcTNedxPMrDrKeem9HoevHsbM033Nxex0ch_9hBs2fmmqPDzS9hHMcASe4CajIzY1eK.S2NenRhm4WpuDfbxQZDt74Z7bBIMIgDOepOke2oWNk1eas.u0MNioYN3jwnXspnXf45BzIsOgfeD8YivP_ybQReY4v6vX680glwnzXepbpIsNraQsmyFcXahLxB0bHWvRjupBzI7TmBn14ryWkh3o.sP9ulAtYQrW17eE2W_WN.qGpYHImEdxJqgWqlIlh2.VGIJaR2aIChrjzL3TYjz8t8k2FESqzPUv3NQSKUq6x1KRs50uwKqTZ4Ci2m801GtLbQ9_HsBMz6UGyvDv1elHe1fqxnsyU0ScFHr68UwJcIPmvoodgjrckkii8Ing3wYMvFbCUWGC2JM6E3mpEan9IqN6kpYOxFlYlZYBGI_jNQrYubAeW90FLRYGZkTV2h3pYneekpjHHU530FqcbbMQa_T58gwj4sbmXsfgBMH0sHxcKcPI3HPmvgys8DXA6ENQSiLnajElVNudOafrCdu4hg4NKRTXwMqHEoS4BhN6EBliswi8bXQsNvOal2WGe1RQt3zdQChRtGLKD2GWyT4KFWCLjtxnv2XmhpUZhglBQ9zTqq1ld18QT2U45rkN.fyAcVBsodsWczHK_YM1R2JeuI6g9XrEay5VZak_PPlTtT8Rh2ipXeSDfCmNW3K9SOxk2tYL51ml1VbVrV_GJPud8k3bY.3q_VJ8CSFe6E2zQ8vdYAxf_e28AmUkFFUGCXrgwzADfXDHXr4EtltIlVNbIcFDeF9KowQ55M_G_gZZXlnDPvSeuXUId8',mdrd: 'g86EIgkmPtemdayIFdZ6H8kSWbwCtV87L6mNh3Kf3io-1774482306-1.2.1.1-HsXiemVthe22yN_Jixj3UyDSOrP8nUFzsrSNi5EEiv4ecASCSQYWMDy8xE95NhhW9fvq1z94CfEawp8qld2rksiWze_lO.wx4742t2hqRG.jts0VATPtebRclPaxlS_j6zS1kvURydIBJA8Y0Xq1xG9xllv1EJEDoU46QUcrwargg4xuqpLpGFghaaQzKmrFAngjlej0ShnOhhn4GnvGKDmp8j7BbyGTwBj0bVuaxrx2rBEDpvSsEfeDPwoAALONy3adqSliDnJI86O_HO4zp4yiQjNfdANQVcydPc3_nQ8CYUeIb8vq8MsLIy2shaQ2ozZem24MD2gM7jStsopMYqRamXkpkYISnmrja1R4iefgZBjjb4CINM88XPyjY0h4rRB.8WyDztgnEnAdgcjjvc3eyBc_muia50egREjk5EY',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9e21c98fff458ac8';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,"/api/users?__cf_chl_rt_tk=J9PDJlw9HvXkN3lyMN2SZqieIVuAyxeUZ0ogNR8SKE8-1774482306-1.0.1.1-_.FELlfimSRK1v.9fhypbJegj2Bqxi1nFwpLAKsf9gw"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script>
+  </body>
+</html>
+]]></system-out>
+    <system-err><![CDATA[[main] INFO com.qa.ra.tests.BaseApiTest - === Setting up test ===
+[main] INFO com.qa.ra.tests.BaseApiTest - Starting: Create user without name (should fail)
+[main] WARN com.qa.ra.client.UserApiClient - Creating user WITHOUT name (invalid) - job: Senior QA Engineer
+[main] INFO com.qa.ra.client.ApiClient - POST request to: /users
+[main] INFO com.qa.ra.tests.BaseApiTest - Response status: 403
+[main] INFO com.qa.ra.tests.BaseApiTest - Response: <html lang="en-US">
+  <head>
+    <title>Just a moment...</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+    <meta name="robots" content="noindex,nofollow"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style>
+    <meta http-equiv="refresh" content="360"/>
+  </head>
+  <body>
+    <div class="main-wrapper" role="main">
+      <div class="main-content">
+        <noscript>
+          <div class="h2">
+            <span id="challenge-error-text">Enable JavaScript and cookies to continue</span>
+          </div>
+        </noscript>
+      </div>
+    </div>
+    <script>(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9e21c98fff458ac8',cH: 'MYEerah1tIX3ysGwACN.o3j0VvjGgoR5Eu2ShohwmdY-1774482306-1.2.1.1-Zx.1B_ZrPVZKr1JiLrb2bdtqIMDi.Atj_3YXS8dAfUPqOYL4v._UaP07SyK9Deis',cUPMDTk:"/api/users?__cf_chl_tk=J9PDJlw9HvXkN3lyMN2SZqieIVuAyxeUZ0ogNR8SKE8-1774482306-1.0.1.1-_.FELlfimSRK1v.9fhypbJegj2Bqxi1nFwpLAKsf9gw",cFPWv: 'g',cITimeS: '1774482306',cTplC:0,cTplO:0,cTplV:5,cTplB: '0',fa:"/api/users?__cf_chl_f_tk=J9PDJlw9HvXkN3lyMN2SZqieIVuAyxeUZ0ogNR8SKE8-1774482306-1.0.1.1-_.FELlfimSRK1v.9fhypbJegj2Bqxi1nFwpLAKsf9gw",md: '6tPLgId2tf6H_WIEsdl9Y5LRqT0mFNDEvYeeyUIfqNI-1774482306-1.2.1.1-zm5jd_3j1BzB37ZWacJBjTeP3woCKB5VgXe_gq9oHp1eaTOCUPMhHObtg8uo16FYMCE0GH9wW52YBehxyTZPZYocPrhZw2qQxS2AY1KXKwj8IFbTFcTNedxPMrDrKeem9HoevHsbM033Nxex0ch_9hBs2fmmqPDzS9hHMcASe4CajIzY1eK.S2NenRhm4WpuDfbxQZDt74Z7bBIMIgDOepOke2oWNk1eas.u0MNioYN3jwnXspnXf45BzIsOgfeD8YivP_ybQReY4v6vX680glwnzXepbpIsNraQsmyFcXahLxB0bHWvRjupBzI7TmBn14ryWkh3o.sP9ulAtYQrW17eE2W_WN.qGpYHImEdxJqgWqlIlh2.VGIJaR2aIChrjzL3TYjz8t8k2FESqzPUv3NQSKUq6x1KRs50uwKqTZ4Ci2m801GtLbQ9_HsBMz6UGyvDv1elHe1fqxnsyU0ScFHr68UwJcIPmvoodgjrckkii8Ing3wYMvFbCUWGC2JM6E3mpEan9IqN6kpYOxFlYlZYBGI_jNQrYubAeW90FLRYGZkTV2h3pYneekpjHHU530FqcbbMQa_T58gwj4sbmXsfgBMH0sHxcKcPI3HPmvgys8DXA6ENQSiLnajElVNudOafrCdu4hg4NKRTXwMqHEoS4BhN6EBliswi8bXQsNvOal2WGe1RQt3zdQChRtGLKD2GWyT4KFWCLjtxnv2XmhpUZhglBQ9zTqq1ld18QT2U45rkN.fyAcVBsodsWczHK_YM1R2JeuI6g9XrEay5VZak_PPlTtT8Rh2ipXeSDfCmNW3K9SOxk2tYL51ml1VbVrV_GJPud8k3bY.3q_VJ8CSFe6E2zQ8vdYAxf_e28AmUkFFUGCXrgwzADfXDHXr4EtltIlVNbIcFDeF9KowQ55M_G_gZZXlnDPvSeuXUId8',mdrd: 'g86EIgkmPtemdayIFdZ6H8kSWbwCtV87L6mNh3Kf3io-1774482306-1.2.1.1-HsXiemVthe22yN_Jixj3UyDSOrP8nUFzsrSNi5EEiv4ecASCSQYWMDy8xE95NhhW9fvq1z94CfEawp8qld2rksiWze_lO.wx4742t2hqRG.jts0VATPtebRclPaxlS_j6zS1kvURydIBJA8Y0Xq1xG9xllv1EJEDoU46QUcrwargg4xuqpLpGFghaaQzKmrFAngjlej0ShnOhhn4GnvGKDmp8j7BbyGTwBj0bVuaxrx2rBEDpvSsEfeDPwoAALONy3adqSliDnJI86O_HO4zp4yiQjNfdANQVcydPc3_nQ8CYUeIb8vq8MsLIy2shaQ2ozZem24MD2gM7jStsopMYqRamXkpkYISnmrja1R4iefgZBjjb4CINM88XPyjY0h4rRB.8WyDztgnEnAdgcjjvc3eyBc_muia50egREjk5EY',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9e21c98fff458ac8';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,"/api/users?__cf_chl_rt_tk=J9PDJlw9HvXkN3lyMN2SZqieIVuAyxeUZ0ogNR8SKE8-1774482306-1.0.1.1-_.FELlfimSRK1v.9fhypbJegj2Bqxi1nFwpLAKsf9gw"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script>
+  </body>
+</html>
+]]></system-err>
+  </testcase>
+  <testcase name="testDeleteUser" classname="com.qa.ra.tests.UserApiTests" time="0.098">
+    <error message="Failed to parse the JSON document" type="io.restassured.path.json.exception.JsonPathException"><![CDATA[io.restassured.path.json.exception.JsonPathException: Failed to parse the JSON document
+	at com.qa.ra.tests.UserApiTests.testDeleteUser(UserApiTests.java:165)
+Caused by: groovy.json.JsonException: Lexing failed on line: 1, column: 1, while reading '<', no possible valid JSON value or punctuation could be recognized.
+	at com.qa.ra.tests.UserApiTests.testDeleteUser(UserApiTests.java:165)
+]]></error>
+    <system-err><![CDATA[[main] INFO com.qa.ra.tests.BaseApiTest - === Setting up test ===
+[main] INFO com.qa.ra.tests.BaseApiTest - Starting: Delete user successfully
+[main] INFO com.qa.ra.client.UserApiClient - Creating user - name: QA Test User, job: Senior QA Engineer
+[main] INFO com.qa.ra.client.ApiClient - POST request to: /users
+]]></system-err>
+  </testcase>
+  <testcase name="testGetUserById" classname="com.qa.ra.tests.UserApiTests" time="0.094">
+    <failure message="Status code mismatch. Expected: 200, Actual: 403" type="java.lang.AssertionError">java.lang.AssertionError: Status code mismatch. Expected: 200, Actual: 403
+	at com.qa.ra.tests.UserApiTests.testGetUserById(UserApiTests.java:99)
+</failure>
+    <system-err><![CDATA[[main] INFO com.qa.ra.tests.BaseApiTest - === Setting up test ===
+[main] INFO com.qa.ra.tests.BaseApiTest - Starting: Get user by ID
+[main] INFO com.qa.ra.client.UserApiClient - Getting user - ID: 1
+[main] INFO com.qa.ra.client.ApiClient - GET request to: /users/1
+[main] INFO com.qa.ra.utils.ResponseValidator - Validating status code. Expected: 200, Actual: 403
+]]></system-err>
+  </testcase>
+  <testcase name="testCreateUserSuccessfully" classname="com.qa.ra.tests.UserApiTests" time="0.076">
+    <failure message="Status code mismatch. Expected: 201, Actual: 403" type="java.lang.AssertionError">java.lang.AssertionError: Status code mismatch. Expected: 201, Actual: 403
+	at com.qa.ra.tests.UserApiTests.testCreateUserSuccessfully(UserApiTests.java:74)
+</failure>
+    <system-err><![CDATA[[main] INFO com.qa.ra.tests.BaseApiTest - === Setting up test ===
+[main] INFO com.qa.ra.tests.BaseApiTest - Starting: Create user successfully
+[main] INFO com.qa.ra.client.UserApiClient - Creating user - name: QA Test User, job: Senior QA Engineer
+[main] INFO com.qa.ra.client.ApiClient - POST request to: /users
+[main] INFO com.qa.ra.utils.ResponseValidator - Validating status code. Expected: 201, Actual: 403
+]]></system-err>
+  </testcase>
+  <testcase name="testListUsersFirstPage" classname="com.qa.ra.tests.UserApiTests" time="0.088">
+    <failure message="Status code mismatch. Expected: 200, Actual: 403" type="java.lang.AssertionError">java.lang.AssertionError: Status code mismatch. Expected: 200, Actual: 403
+	at com.qa.ra.tests.UserApiTests.testListUsersFirstPage(UserApiTests.java:30)
+</failure>
+    <system-err><![CDATA[[main] INFO com.qa.ra.tests.BaseApiTest - === Setting up test ===
+[main] INFO com.qa.ra.tests.BaseApiTest - Starting: List users first page
+[main] INFO com.qa.ra.client.UserApiClient - Listing users - first page
+[main] INFO com.qa.ra.client.ApiClient - GET request to: /users
+[main] INFO com.qa.ra.utils.ResponseValidator - Validating status code. Expected: 200, Actual: 403
+]]></system-err>
+  </testcase>
+</testsuite>
